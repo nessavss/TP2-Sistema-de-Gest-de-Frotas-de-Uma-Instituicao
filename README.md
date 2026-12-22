@@ -4,7 +4,7 @@ Implementação do sistema de gestão de frotas em python - TP2 de POO / 2026
 ### Integrantes do Grupo:
 - Arissa Saraiva
 - Fabiana Chicanha
-- Hérman Ernesto
+- Hérman Sapalo
 - Isaac Chicolomuenho
 - Steven Orlando
 - Vanessa Pedro
