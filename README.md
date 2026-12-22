@@ -4,7 +4,7 @@ Implementação do sistema de gestão de frotas em python - TP2 de POO / 2026
 ### Integrantes do Grupo:
 - Arissa Saraiva - 241030028 - Eng. Electrónica
 - Fabiana Chicanha - 241010019 - Eng. Informática
-- Hérman Ernesto - 241010012 - Eng. Informática
+- Hérman Sapalo - 241010012 - Eng. Informática
 - Isaac Chicolomuenho - 241030022 - Eng. Electrónica
 - Steven Orlando - 241030016 - Eng. Electrónica
 - Vanessa Pedro - 241010000 - Eng. Informática
