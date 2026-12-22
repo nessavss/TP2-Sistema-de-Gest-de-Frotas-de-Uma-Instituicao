@@ -2,12 +2,12 @@
 Implementação do sistema de gestão de frotas em python - TP2 de POO / 2026
 
 ### Integrantes do Grupo:
-- Arissa Saraiva
-- Fabiana Chicanha
-- Hérman Sapalo
-- Isaac Tchicolomuenho
-- Steven Orlando
-- Vanessa Pedro
+- Arissa Saraiva - 241030028 - Eng. Electrónica
+- Fabiana Chicanha - 241010019 - Eng. Informática
+- Hérman Sapalo - 241010012 - Eng. Informática
+- Isaac Tchicolomuenho - 241030022 - Eng. Electrónica
+- Steven Orlando - 241030016 - Eng. Electrónica
+- Vanessa Pedro - 241010000 - Eng. Informática
 
 ### Descrição do projeto: 
 Este trabalho consiste na implementação de um Sistema de Gestão de Frotas de uma Instituição, com o propósito de organizar e gerir informações relacionadas com pessoas, veículos e atividades associadas ao funcionamento de uma frota.
